@@ -1,0 +1,16 @@
+Welcome to the Design2Code wiki!
+
+;:blanco Frameworkを勉強して設計書からソースコードを自動生成するツールを研究開発する
+
+==勉強する利用==
+*blanco Frameworkの概要説明（ポイントはBlanco2gですね）
+*:https://www.ospn.jp/osc2012-fall/pdf/OSC2012TokyoFall_blancoFramework.pdf
+*blanco FrameworkのHP
+*:https://ja.osdn.net/projects/blancofw/
+
+
+*一部読む必要な文書
+**Excelからプログラムを作る多言語対応オープンソース
+**:http://www.atmarkit.co.jp/fjava/special/blanco/blanco_1.html
+**お決まりコードを設計書から自動生成するblancoCsv 
+**:http://www.atmarkit.co.jp/ait/articles/0706/06/news134.html
