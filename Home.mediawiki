@@ -14,3 +14,6 @@ Welcome to the Design2Code wiki!
 **:http://www.atmarkit.co.jp/fjava/special/blanco/blanco_1.html
 **お決まりコードを設計書から自動生成するblancoCsv 
 **:http://www.atmarkit.co.jp/ait/articles/0706/06/news134.html
+==サンプルを作る必要==
+*Eclipseのプラグイン(プラグインのイメージを合わせる為)
+*Eclipseのプラグインにより、簡単なサンプルを作成する
