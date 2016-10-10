@@ -2,7 +2,7 @@ Welcome to the Design2Code wiki!
 
 ;:blanco Frameworkを勉強して設計書からソースコードを自動生成するツールを研究開発する
 
-==勉強する利用==
+==勉強する資料==
 *blanco Frameworkの概要説明（ポイントはBlanco2gですね）
 *:https://www.ospn.jp/osc2012-fall/pdf/OSC2012TokyoFall_blancoFramework.pdf
 *blanco FrameworkのHP
