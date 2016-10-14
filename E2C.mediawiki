@@ -1,2 +1,3 @@
 ==参考資料==
 *[https://ja.osdn.net/projects/blancofw/releases/p4055 blancoCsv]
+**blanco.plugin.csv_1.2.4.1-eclipse3.2.jar   EclipseのPlugin　　ただ、最新版Eclipseに利用できるかは要確認
