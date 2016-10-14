@@ -43,9 +43,8 @@ Welcome to the Design2Code wiki!
 
 
 ==作業==
-===e2c===
-
-===c2c===
+*[https://github.com/C3140/Design2Code/wiki/E2C e2c]
+*[https://github.com/C3140/Design2Code/wiki/C2C c2c]
 
 
 ==勉強する資料==
