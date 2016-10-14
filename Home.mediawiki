@@ -54,7 +54,7 @@ Welcome to the Design2Code wiki!
 *blanco FrameworkのHP
 *:https://ja.osdn.net/projects/blancofw/
 *Blanco1g Framework
-*http://hp.vector.co.jp/authors/VA027994/blanco/blanco.ja.html
+*:http://hp.vector.co.jp/authors/VA027994/blanco/blanco.ja.html
 
 
 *一部読む必要な文書
