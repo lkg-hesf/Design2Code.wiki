@@ -1,1 +1,2 @@
-==ss==
+==参考資料==
+*[https://ja.osdn.net/projects/blancofw/releases/p4055 blancoCsv]
