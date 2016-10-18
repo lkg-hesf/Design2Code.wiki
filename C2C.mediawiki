@@ -1,3 +1,6 @@
-==ソース理解==
-*キーワード：
-**[https://www.ibm.com/developerworks/jp/opensource/library/os-ast/ ASTParser]
+==blanco2gのソース理解==
+*入力ソースコードの解析
+**blancoEclipseAST2Cgを利用する
+**参考資料：[https://www.ibm.com/developerworks/jp/opensource/library/os-ast/ ASTParser]
+*出力ソースコードの生成
+**blancoCg-1.5.5を利用する
